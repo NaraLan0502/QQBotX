@@ -1,0 +1,63 @@
+# ========== Python 常见忽略 ==========
+# 字节码/缓存
+__pycache__/
+*.py[cod]
+*$py.class
+logs/
+*.log
+*.log.*
+config.yaml
+todo.md
+data/
+docs/参考_*.md
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+mcp_probe.py
+
+# 构建/发布目录
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+
+# 测试/覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== Playwright 特定忽略 ==========
+# Playwright 测试结果和报告
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+.playwright-mcp/
+
+# 忽略根目录下的所有一级子文件夹（不递归）
+command/*/

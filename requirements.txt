@@ -1,0 +1,6 @@
+qq-botpy>=1.2.1,<2
+APScheduler>=3.10,<4
+PyYAML>=5.4
+httpx>=0.25
+pillow>=10
+playwright>=1.45
